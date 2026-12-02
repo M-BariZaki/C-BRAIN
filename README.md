@@ -45,6 +45,22 @@ The programs generate:
 
 The VTK results can be visualized and animated using ParaView.
 
+## Project Files and Results
+
+The repository is organized into the following directories:
+
+1. **Code/**  
+   Contains the C++ source codes used for the finite element implementation and simulations.
+
+2. **Data/**  
+   Contains Excel files with the numerical results obtained from the simulations.
+
+3. **Plots/**  
+   Contains plots illustrating the simulated mechanical responses under different loading conditions.
+
+4. **ParaView_Animations/**  
+   Contains MP4 animations of selected simulation results, generated using ParaView. The stress fields shown in these animations represent Cauchy stresses rather than nominal stresses.
+
 ## Extension to Other Brain Regions
 
 Using the same modelling framework, other brain regions, such as the Corona Radiata, Corpus Callosum, and Basal Ganglia, can also be investigated by incorporating their respective viscoelastic material parameters obtained from experimental data.
